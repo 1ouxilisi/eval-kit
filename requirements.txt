@@ -1,0 +1,3 @@
+# No third-party dependencies. Python 3.9+ standard library only.
+# The LLM judge uses urllib from the standard library by design, so that
+# `docker compose up` works with no install step.

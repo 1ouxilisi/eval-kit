@@ -1,0 +1,35 @@
+name: eval
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      # No install step: the harness is standard library only.
+      - name: self-test (metric invariants)
+        run: python -m runner.selftest
+
+      - name: run harness
+        run: python -m runner.main --data data/eval_set.jsonl --out out
+
+      # A baseline that silently drifts is worse than no baseline.
+      - name: gate on the published floor
+        run: python -m runner.gate --metrics out/metrics.json --min-accuracy 0.85 --min-kappa 0.55
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report-py${{ matrix.python-version }}
+          path: out/

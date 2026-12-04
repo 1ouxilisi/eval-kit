@@ -1,0 +1,17 @@
+services:
+  eval:
+    build: .
+    image: eval-kit:latest
+    volumes:
+      - ./out:/app/out
+    environment:
+      # Optional. Leave unset to run the deterministic rule baseline.
+      - JUDGE=${JUDGE:-rule}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - MODEL=${MODEL:-}
+    command: >
+      sh -c "python3 -m runner.main
+             --data data/eval_set.jsonl
+             --out out
+             --judge $${JUDGE}"

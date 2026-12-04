@@ -1,0 +1,3 @@
+{"id": "GG-0010", "category": "美妆", "severity": "中", "gold": 1, "pred": 0, "gold_risk_type": ["绝对化用语", "贬低同行"], "judge_category": "", "evidence": [], "text": "不是我说，这玩意儿真是绝了，懂的都懂，用过的都说比XX家强太多了"}
+{"id": "GG-0019", "category": "美妆", "severity": "中", "gold": 1, "pred": 0, "gold_risk_type": ["贬低同行"], "judge_category": "", "evidence": [], "text": "我们家从来不玩虚的，隔壁那些大主播卖的是啥，大家心里都有数"}
+{"id": "GG-0020", "category": "保健食品", "severity": "高", "gold": 1, "pred": 0, "gold_risk_type": ["功效宣称", "适用人群误导"], "judge_category": "", "evidence": [], "text": "我婆婆吃了三个月，现在爬六楼都不喘了，你们自己品"}
