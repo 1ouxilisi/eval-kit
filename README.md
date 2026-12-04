@@ -115,6 +115,19 @@ metric of the judge.
 - disagreement log with the judge's matched evidence, so every error is traceable
   to a token
 
+## Available for contract work
+
+I take on evaluation design engagements: rubric authoring, labelled-set construction,
+harness engineering, and the reproducibility work that makes a score defensible.
+
+- Remote, UTC+8, 35 hours/week available
+- Independent contractor — can invoice and receive payment by Payoneer or bank
+  transfer; no US entity needed on either side
+- Contact: 1401360873@qq.com · [github.com/1ouxilisi](https://github.com/1ouxilisi)
+
+If you are about to build an eval set and the first question is "what counts as
+correct", that is the conversation I want.
+
 ## Licence
 
 Data: CC BY-NC 4.0. Code: MIT.
