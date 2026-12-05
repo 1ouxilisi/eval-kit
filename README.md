@@ -68,7 +68,7 @@ usually lies:
 - **rules that quietly widen until they match everything** — the guard rail
   asserts that "第一次使用" stays clean while "全网最低价" fires.
 
-CI runs the self-test on Python 3.9 / 3.11 / 3.13 and then gates on the floor
+CI runs the self-test on Python 3.11 / 3.13 and then gates on the floor
 (`runner/gate.py --min-accuracy 0.85 --min-kappa 0.55`). A change that makes the
 baseline worse breaks the build rather than shipping.
 
