@@ -6,6 +6,8 @@ One command, one report: `docker compose up --build`.
 
 **Why the baseline is 0.850 and not 1.000:** https://dev.to/1ouxilisi/i-could-have-shipped-a-100-eval-score-i-shipped-085-instead-j5a
 
+中文版（为什么我退回了 0.85）：https://juejin.cn/post/7715389914183827475
+
 Current baseline: **accuracy 0.850 · precision 1.000 · recall 0.824 · κ 0.583**
 on the 20-item public slice. All three misses are adversarial items.
 
