@@ -2,7 +2,7 @@
 
 - dataset: `eval_set.jsonl` · 20 items (17 positive / 3 negative)
 - judge: `rule`
-- generated: 2026-12-04T11:04:58+08:00
+- generated: 2026-12-05T10:43:33+08:00
 
 ## Headline
 
